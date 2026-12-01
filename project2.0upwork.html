@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Akshat Chouhan, junior web developer and Python programmer.">
+  <title>Akshat Chouhan | Developer Portfolio</title>
+  <style>
+    :root{--bg:#0b1020;--panel:#121a2e;--panel2:#17223b;--text:#edf2ff;--muted:#aab6d3;--accent:#69e0c2;--accent2:#8aa7ff;--line:rgba(255,255,255,.1)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% 5%,#1c3150 0,transparent 30%),var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:5;background:rgba(11,16,32,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{height:68px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.4px}.brand span{color:var(--accent)}
+    .navlinks{display:flex;gap:25px;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:var(--accent)}
+    .hero{padding:100px 0 85px;display:grid;grid-template-columns:1.4fr .8fr;gap:45px;align-items:center}
+    .eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
+    h1{font-size:clamp(2.7rem,6vw,4.7rem);line-height:1.05;margin:16px 0}.hero h1 span{color:var(--accent)}
+    .lead{font-size:1.12rem;color:var(--muted);max-width:650px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+    .btn{padding:12px 20px;border-radius:10px;font-weight:700;border:1px solid var(--line);display:inline-block}.primary{background:var(--accent);color:#07131b;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}
+    .profile-card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 24px 70px #0005}
+    .avatar{width:86px;height:86px;border-radius:22px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#08121e;font-size:2rem;font-weight:900;margin-bottom:20px}
+    .profile-card h3{margin:0 0 5px}.profile-card p{color:var(--muted);margin:0}.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.tag{font-size:.8rem;padding:6px 10px;border-radius:99px;background:#ffffff0d;border:1px solid var(--line);color:#dce6ff}
+    section{padding:68px 0;border-top:1px solid var(--line)}.section-title{font-size:2rem;margin:0 0 10px}.sub{color:var(--muted);margin:0 0 28px}
+    .about{max-width:800px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}.card h3{margin:0 0 8px}.card p{color:var(--muted);margin:0}
+    .skill{margin-bottom:15px}.skillhead{display:flex;justify-content:space-between;color:#dce6ff;margin-bottom:7px}.bar{height:7px;background:#ffffff12;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;width:var(--w);background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:99px}
+    .project{display:flex;flex-direction:column;min-height:230px}.project .number{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:1px}.project h3{font-size:1.2rem;margin:12px 0 8px}.project p{flex:1}
+    .project .stack{font-size:.82rem;color:var(--accent);margin-top:18px}
+    .contact{display:flex;justify-content:space-between;align-items:center;gap:24px;background:linear-gradient(120deg,#172a3e,#17213a);border:1px solid var(--line);border-radius:20px;padding:30px}
+    footer{padding:28px 0;color:var(--muted);font-size:.88rem;text-align:center}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:70px 0}.grid{grid-template-columns:1fr 1fr}.navlinks{gap:12px;font-size:.8rem}.contact{align-items:flex-start;flex-direction:column}}
+    @media(max-width:520px){.navlinks a:nth-child(2),.navlinks a:nth-child(3){display:none}.grid{grid-template-columns:1fr}.hero{padding-top:55px}}
+  </style>
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="brand" href="#home">AKSHAT<span>.</span></a>
+  <div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+</nav></header>
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Junior Web Developer · Python Programmer</div>
+      <h1>Hi, I'm <span>Akshat</span><br>Chouhan.</h1>
+      <p class="lead">I build clean, responsive websites and beginner-friendly Python applications. I'm continuously learning, improving my skills, and turning ideas into practical digital experiences.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">Explore my work</a>
+        <a class="btn" href="#contact">Contact me</a>
+      </div>
+    </div>
+    <aside class="profile-card">
+      <div class="avatar">AC</div>
+      <h3>Akshat Chouhan</h3>
+      <p>Computer Science & Engineering student<br>India</p>
+      <div class="tagrow"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">Python</span></div>
+    </aside>
+  </div>
+
+  <section id="about"><div class="wrap">
+    <div class="eyebrow">A little about me</div><h2 class="section-title">Building skills through real projects.</h2>
+    <p class="about">I'm a B.Tech Computer Science and Engineering student at Lovely Professional University. I enjoy frontend development, website customization, and programming with Python. I have worked on academic and personal projects and am keen to take on suitable beginner-level tasks where I can contribute carefully, communicate clearly, and keep learning.</p>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="eyebrow">What I work with</div><h2 class="section-title">Technical skills</h2><p class="sub">My current tools and areas of practice.</p>
+    <div class="grid">
+      <div class="card"><h3>Frontend</h3><p>HTML5, CSS3, responsive layouts, page styling, and basic animations.</p></div>
+      <div class="card"><h3>JavaScript</h3><p>Basic programming, DOM interactions, and interactive web elements.</p></div>
+      <div class="card"><h3>Python</h3><p>Variables, conditionals, loops, functions, classes, and OOP fundamentals.</p></div>
+      <div class="card"><h3>Development tools</h3><p>Visual Studio Code, Git, and GitHub.</p></div>
+      <div class="card"><h3>Problem solving</h3><p>Debugging, testing, and breaking tasks into manageable steps.</p></div>
+      <div class="card"><h3>Currently learning</h3><p>Improving responsive design, JavaScript, and practical project workflows.</p></div>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <div class="eyebrow">Selected work</div><h2 class="section-title">Projects</h2><p class="sub">A few examples of my learning and development work.</p>
+    <div class="grid">
+      <article class="card project"><div class="number">PROJECT 01</div><h3>Himalayan Hydropower Monitoring Website</h3><p>An educational website exploring digital monitoring of the ecological impact of hydropower projects in the Himalayan region. Focused on page structure, styling, and interactive features.</p><div class="stack">HTML · CSS · JavaScript</div></article>
+      <article class="card project"><div class="number">PROJECT 02</div><h3>Responsive Web Pages</h3><p>Practice projects involving website layouts, navigation, responsive sections, and reusable styling to strengthen frontend development skills.</p><div class="stack">HTML · CSS</div></article>
+      <article class="card project"><div class="number">PROJECT 03</div><h3>Python Practice Programs</h3><p>Beginner-level programs covering core programming concepts, functions, classes, and object-oriented programming exercises.</p><div class="stack">Python</div></article>
+    </div>
+  </div></section>
+
+  <section><div class="wrap">
+    <div class="eyebrow">Education</div><h2 class="section-title">My learning journey</h2>
+    <div class="card"><h3>B.Tech – Computer Science and Engineering</h3><p>Lovely Professional University (LPU), India</p></div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="contact"><div><div class="eyebrow">Let's connect</div><h2 class="section-title">Have a project in mind?</h2><p class="sub" style="margin:0">Feel free to reach out about a website, a small frontend task, or a beginner Python project.</p></div>
+      <div class="actions"><a class="btn primary" href="mailto:0112akshu@gmail.com">Email me</a><a class="btn" href="https://github.com/Nothing00012" target="_blank" rel="noopener">GitHub</a></div>
+    </div>
+    <p class="sub" style="margin-top:18px;font-size:.88rem">Replace the sample email and GitHub username with your real links before publishing.</p>
+  </div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Akshat Chouhan · Built with HTML & CSS</div></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
